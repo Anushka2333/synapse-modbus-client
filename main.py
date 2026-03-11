@@ -5,10 +5,10 @@ import random
 import datetime
 from pymodbus.client import ModbusSerialClient
 
-# Configure logging
+
 logging.basicConfig(level=logging.INFO)
 
-PORT = "COM3"      # Change if needed (example: COM4 or /dev/ttyUSB0)
+PORT = "COM3"      
 SLAVE_ID = 1
 
 
